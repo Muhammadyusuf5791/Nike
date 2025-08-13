@@ -1,0 +1,82 @@
+.reklama {
+    width: 100%;
+    height: auto;
+    padding: 40px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reklama-container {
+    width: 95%;
+    height: 80vh;
+    padding: 40px 20px;
+    background-image: url('/src/assets/img12.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    flex-direction: column;
+    text-align: center;
+    color: white; /* matn oq rangda bo‘lsin */
+    position: relative;
+    overflow: hidden;
+}
+
+/* Orqa fon uchun qoramtir qatlam */
+.reklama-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45); /* yarim shaffof qora */
+    z-index: 0;
+}
+
+/* Matnlar ustida chiqishi uchun */
+.reklama-container h1,
+.reklama-container p,
+.reklama-container button {
+    position: relative;
+    z-index: 1;
+}
+
+/* H1 stili */
+.reklama-container h1 {
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+/* P stili */
+.reklama-container p {
+    font-size: 18px;
+    font-weight: 400;
+    max-width: 500px;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+/* Button stili */
+.reklama-container button {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease, transform 0.2s ease;
+}
+
+.reklama-container button:hover {
+    background-color: #e60000;
+    transform: translateY(-3px);
+}

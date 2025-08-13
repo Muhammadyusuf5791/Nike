@@ -1,0 +1,151 @@
+.sport {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #f9f9f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.sport-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: 30px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.sport-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 25px;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.sport-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+.sport-card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.sport-card h2 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #666;
+  margin: 10px 0 5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.sport-card h1 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.sport-card p {
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.sport-card button {
+  background: #111;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-top: auto;
+  align-self: center;
+  width: 80%;
+  max-width: 200px;
+}
+
+.sport-card button:hover {
+  background: #333;
+  transform: scale(1.02);
+}
+
+/* Responsive Media Queries */
+@media (max-width: 1024px) {
+  .sport-container {
+    gap: 20px;
+  }
+  
+  .sport-card img {
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sport-container {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    max-width: 600px;
+  }
+  
+  .sport-card {
+    padding: 20px;
+  }
+  
+  .sport-card img {
+    height: 350px;
+  }
+  
+  .sport-card h1 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 576px) {
+  .sport {
+    padding: 30px 15px;
+  }
+  
+  .sport-card img {
+    height: 250px;
+  }
+  
+  .sport-card h1 {
+    font-size: 20px;
+  }
+  
+  .sport-card button {
+    padding: 10px 20px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 400px) {
+  .sport-card img {
+    height: 200px;
+  }
+  
+  .sport-card h2 {
+    font-size: 14px;
+  }
+  
+  .sport-card h1 {
+    font-size: 18px;
+  }
+}
